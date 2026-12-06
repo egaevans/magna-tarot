@@ -656,6 +656,42 @@
           <div><div class="eyebrow">Find the clarity you need</div><h2>Temukan Sesi yang Sesuai</h2><p class="section-intro">Mulai dari satu pertanyaan spesifik hingga eksplorasi diri yang lebih mendalam. Pilih layanan yang paling sesuai dengan kebutuhanmu saat ini.</p></div>
           <a class="text-link" href="layanan.html">Lihat semua layanan ↗</a>
         </div>
+        <div class="promo27">
+  <div>
+    <span class="promo27-tag">Prediksi detail · Semua aspek hidup</span>
+    <h3>Special Reading: Kehidupanmu di 2027</h3>
+    <div class="promo27-hook">Jangan tebak-tebak arah hidupmu tahun depan.</div>
+    <p>Temukan jawaban dan panduan untuk menjalani tahun 2027-mu dengan lebih percaya diri.</p>
+    <ul class="promo27-chips"><li><b>♡</b>Cinta</li><li><b>✦</b>Karier</li><li><b>◈</b>Keuangan</li><li><b>☾</b>Energi Personal</li></ul>
+  </div>
+  <div class="promo27-cta">
+    <button type="button" class="btn btn-gold" id="promo27-open" aria-haspopup="dialog">Dapatkan Sekarang</button>
+    <small>Hasil berupa PDF 15–20 halaman</small>
+  </div>
+
+  <div class="promo27-modal" id="promo27-modal" role="dialog" aria-modal="true" aria-labelledby="promo27-title" hidden>
+    <div class="promo27-panel">
+      <button type="button" class="promo27-close" data-promo27-close aria-label="Tutup">✕</button>
+      <div class="eyebrow">Siap menyambut perubahan di tahun depan?</div>
+      <h3 id="promo27-title">Special Reading: Kehidupanmu di 2027</h3>
+      <p class="promo27-sub">Temukan jawaban dan panduan untuk menjalani tahun 2027-mu dengan lebih percaya diri.</p>
+      <div class="promo27-ask">Apa yang akan kamu dapatkan?</div>
+      <ul class="promo27-list">
+        <li><strong>Tantangan yang Perlu Diantisipasi</strong><span>Kenali potensi hambatan dan cara menghadapinya.</span></li>
+        <li><strong>Solusi &amp; Pesan Semesta</strong><span>Dapatkan arahan dan insight untuk langkah terbaikmu.</span></li>
+        <li><strong>Gambaran Kehidupan Pribadi</strong><span>Cinta, hubungan, dan keseimbangan diri.</span></li>
+        <li><strong>Prediksi Cinta, Karier, dan Keuangan</strong><span>Peluang dan perkembangan di berbagai aspek hidup.</span></li>
+        <li><strong>Energi Personal di Tahun 2027</strong><span>Kenali energi dominan yang memengaruhi hidupmu.</span></li>
+        <li><strong>Pesan untuk apa yang perlu dilepaskan dan dibangun</strong><span>Langkah penting menuju babak baru.</span></li>
+      </ul>
+      <div class="promo27-foot">
+        <div class="promo27-pdf"><b>Hasil Reading berupa PDF 15–20 Halaman</b>Lengkap, detail, &amp; personal.</div>
+        <div class="promo27-price"><s>Rp450.000</s><strong>Rp350.000</strong>
+          <a class="btn btn-gold" href="https://wa.me/628977937571?text=Halo%20Magna%20Tarot%2C%20aku%20tertarik%20dengan%20Special%20Reading%3A%20Kehidupanmu%20di%202027." target="_blank" rel="noopener">Book Now ›</a></div>
+      </div>
+    </div>
+  </div>
+</div>
         <div class="service-grid">
           <a class="service-card" href="layanan.html#quick-insight" aria-label="Lihat Quick Insight Reading">
             <img src="assets/tarot-cards-stilllife.jpg" alt="Kartu tarot untuk Quick Insight Reading" loading="lazy">
@@ -804,5 +840,18 @@
       menuToggle.textContent = '☰';
     }));
   </script>
+  <script>
+(function(){
+  var openBtn=document.getElementById('promo27-open'), modal=document.getElementById('promo27-modal');
+  if(!openBtn||!modal) return;
+  document.body.appendChild(modal); /* pindah ke body supaya menutupi seluruh layar */
+  var last;
+  function openIt(){last=document.activeElement;modal.hidden=false;document.documentElement.style.overflow='hidden';modal.querySelector('.promo27-close').focus();}
+  function closeIt(){modal.hidden=true;document.documentElement.style.overflow='';if(last)last.focus();}
+  openBtn.addEventListener('click',openIt);
+  modal.addEventListener('click',function(e){if(e.target===modal||e.target.closest('[data-promo27-close]'))closeIt();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeIt();});
+})();
+</script>
 </body>
 </html>
