@@ -147,6 +147,54 @@ footer{border-top:1px solid rgba(217,173,97,.25);padding:28px 0;background:rgba(
 }
 
 </style>
+    <style>
+/* Special Reading 2027 */
+.promo27{position:relative;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;margin:0 0 30px;padding:30px 38px;border:1px solid var(--gold,#d9ad61);border-radius:10px;overflow:hidden;
+  background:radial-gradient(ellipse at 100% 0%,rgba(217,173,97,.24),transparent 55%),radial-gradient(ellipse at 0% 100%,rgba(242,214,154,.1),transparent 50%),linear-gradient(120deg,#0b1a30,#050d1a);
+  box-shadow:0 0 0 1px rgba(217,173,97,.18),0 14px 44px rgba(0,0,0,.45),0 0 40px rgba(217,173,97,.12)}
+.promo27:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--gold2,#f2d69a),var(--gold,#d9ad61))}
+.promo27-tag{display:inline-block;margin-bottom:10px;padding:4px 12px;border:1px solid var(--line,rgba(217,173,97,.42));border-radius:999px;color:var(--gold2,#f2d69a);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.promo27 h3{margin:0 0 6px;font-family:var(--serif,Georgia,serif);font-weight:500;font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.08;color:var(--cream,#f3eadb)}
+.promo27-hook{margin:0 0 10px;font:italic clamp(1.1rem,2vw,1.4rem)/1.3 var(--serif,Georgia,serif);color:var(--gold2,#f2d69a)}
+.promo27 p{margin:0 0 14px;max-width:60ch;color:var(--muted,#b8bdc8);font-size:.95rem;line-height:1.55}
+.promo27-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.promo27-chips li{padding:6px 14px;border:1px solid var(--line,rgba(217,173,97,.42));border-radius:999px;background:rgba(217,173,97,.1);color:var(--cream,#f3eadb);font-size:.82rem;font-weight:600}
+.promo27-chips b{margin-right:6px;color:var(--gold2,#f2d69a)}
+.promo27-cta{text-align:center}
+.promo27-cta .btn{padding:17px 30px;font-size:.82rem;box-shadow:0 8px 26px rgba(217,173,97,.28)}
+.promo27-cta small{display:block;margin-top:9px;color:var(--muted,#b8bdc8);font-size:.74rem;letter-spacing:.04em}
+@media(prefers-reduced-motion:no-preference){.promo27-cta .btn{animation:promo27Glow 2.8s ease-in-out infinite}}
+@keyframes promo27Glow{0%,100%{box-shadow:0 8px 26px rgba(217,173,97,.25)}50%{box-shadow:0 8px 36px rgba(217,173,97,.55)}}
+.promo27-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(2,6,14,.84);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.promo27-modal[hidden]{display:none}
+.promo27-panel{position:relative;width:min(660px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;padding:30px 28px calc(26px + env(safe-area-inset-bottom,0px));border:1px solid var(--gold,#d9ad61);border-radius:10px;background:linear-gradient(180deg,#0a1728,#050d1a);box-shadow:0 20px 60px rgba(0,0,0,.6);color:var(--cream,#f3eadb)}
+.promo27-close{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line,rgba(217,173,97,.42));background:transparent;color:var(--gold2,#f2d69a);font-size:1.1rem;cursor:pointer}
+.promo27-panel h3{margin:4px 0 6px;padding-right:40px;font-family:var(--serif,Georgia,serif);font-weight:500;font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.1}
+.promo27-sub{color:var(--muted,#b8bdc8);margin:0 0 18px}
+.promo27-ask{margin:0 0 10px;color:var(--gold2,#f2d69a);font-family:var(--serif,Georgia,serif);font-size:1.25rem}
+.promo27-list{list-style:none;margin:0 0 20px;padding:16px 18px;border:1px solid var(--line,rgba(217,173,97,.42));border-radius:8px;background:rgba(3,9,18,.5)}
+.promo27-list li{position:relative;padding:7px 0 7px 22px}
+.promo27-list li:before{content:"✦";position:absolute;left:0;top:7px;color:var(--gold,#d9ad61);font-size:.8rem}
+.promo27-list strong{display:block;color:var(--gold2,#f2d69a);font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.08rem;line-height:1.25}
+.promo27-list span{display:block;color:var(--muted,#b8bdc8);font-size:.85rem;line-height:1.45}
+.promo27-foot{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.promo27-pdf{padding:12px 16px;border:1px solid var(--gold,#d9ad61);border-radius:8px;background:rgba(217,173,97,.1);font-size:.85rem;line-height:1.4}
+.promo27-pdf b{display:block;color:var(--gold2,#f2d69a);font-size:1rem}
+.promo27-price{text-align:right}
+.promo27-price s{display:block;color:var(--muted,#b8bdc8);font-size:.85rem}
+.promo27-price strong{display:block;margin-bottom:8px;font:500 1.9rem var(--serif,Georgia,serif);color:var(--gold2,#f2d69a)}
+@media(max-width:720px){
+ .promo27{grid-template-columns:1fr;gap:16px;text-align:center;padding:26px 18px 22px}
+ .promo27:before{width:100%;height:3px;bottom:auto}
+ .promo27 p{margin:0 auto 14px}
+ .promo27-chips{justify-content:center}
+ .promo27-cta .btn{width:100%}
+ .promo27-panel{padding:26px 18px calc(22px + env(safe-area-inset-bottom,0px))}
+ .promo27-foot{grid-template-columns:1fr}
+ .promo27-price{text-align:center}
+ .promo27-price .btn{width:100%}
+}
+</style>
 </head>
 <body>
 <div class="nav-shell"><nav class="nav wrap" aria-label="Navigasi utama">
@@ -178,6 +226,42 @@ footer{border-top:1px solid rgba(217,173,97,.25);padding:28px 0;background:rgba(
 <article class="card"><span class="pill">Deep reading</span><h3>Soul Clarity Session</h3><p>Sesi mendalam untuk menelaah pola hidup, tema yang berulang, konflik batin, dan arah yang terasa paling bermakna. Cocok ketika kamu ingin melihat gambaran yang lebih luas dan menyusun refleksi untuk langkah berikutnya.</p><div class="price">Rp333.000</div><a class="btn" href="https://wa.me/628977937571?text=Halo%20Magna%2C%20aku%20ingin%20Soul%20Clarity%20Session." target="_blank" rel="noopener">Pilih sesi ↗</a></article>
 </div></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><div class="eyebrow">04 · Explore your inner map</div><h2 id="special-reading">Special Reading</h2><p class="muted">Serangkaian reading tematik untuk kamu yang ingin mengenali diri, mengeksplorasi simbol perjalanan hidup, dan memahami pola yang mungkin terasa berulang.</p></div>
+<div class="promo27">
+  <div>
+    <span class="promo27-tag">Prediksi detail · Semua aspek hidup</span>
+    <h3>Special Reading: Kehidupanmu di 2027</h3>
+    <div class="promo27-hook">Jangan tebak-tebak arah hidupmu tahun depan.</div>
+    <p>Temukan jawaban dan panduan untuk menjalani tahun 2027-mu dengan lebih percaya diri.</p>
+    <ul class="promo27-chips"><li><b>♡</b>Cinta</li><li><b>✦</b>Karier</li><li><b>◈</b>Keuangan</li><li><b>☾</b>Energi Personal</li></ul>
+  </div>
+  <div class="promo27-cta">
+    <button type="button" class="btn btn-gold" id="promo27-open" aria-haspopup="dialog">Dapatkan Sekarang</button>
+    <small>Hasil berupa PDF 15–20 halaman</small>
+  </div>
+
+  <div class="promo27-modal" id="promo27-modal" role="dialog" aria-modal="true" aria-labelledby="promo27-title" hidden>
+    <div class="promo27-panel">
+      <button type="button" class="promo27-close" data-promo27-close aria-label="Tutup">✕</button>
+      <div class="eyebrow">Siap menyambut perubahan di tahun depan?</div>
+      <h3 id="promo27-title">Special Reading: Kehidupanmu di 2027</h3>
+      <p class="promo27-sub">Temukan jawaban dan panduan untuk menjalani tahun 2027-mu dengan lebih percaya diri.</p>
+      <div class="promo27-ask">Apa yang akan kamu dapatkan?</div>
+      <ul class="promo27-list">
+        <li><strong>Tantangan yang Perlu Diantisipasi</strong><span>Kenali potensi hambatan dan cara menghadapinya.</span></li>
+        <li><strong>Solusi &amp; Pesan Semesta</strong><span>Dapatkan arahan dan insight untuk langkah terbaikmu.</span></li>
+        <li><strong>Gambaran Kehidupan Pribadi</strong><span>Cinta, hubungan, dan keseimbangan diri.</span></li>
+        <li><strong>Prediksi Cinta, Karier, dan Keuangan</strong><span>Peluang dan perkembangan di berbagai aspek hidup.</span></li>
+        <li><strong>Energi Personal di Tahun 2027</strong><span>Kenali energi dominan yang memengaruhi hidupmu.</span></li>
+        <li><strong>Pesan untuk apa yang perlu dilepaskan dan dibangun</strong><span>Langkah penting menuju babak baru.</span></li>
+      </ul>
+      <div class="promo27-foot">
+        <div class="promo27-pdf"><b>Hasil Reading berupa PDF 15–20 Halaman</b>Lengkap, detail, &amp; personal.</div>
+        <div class="promo27-price"><s>Rp450.000</s><strong>Rp350.000</strong>
+          <a class="btn btn-gold" href="https://wa.me/628977937571?text=Halo%20Magna%20Tarot%2C%20aku%20tertarik%20dengan%20Special%20Reading%3A%20Kehidupanmu%20di%202027." target="_blank" rel="noopener">Book Now ›</a></div>
+      </div>
+    </div>
+  </div>
+</div>    
 <div class="card-grid">
 <article class="card"><h3>Soul Map Reading</h3><p>Pembacaan personal dalam bentuk PDF 15–20 halaman yang mencakup: Analisa karakter dan kepribadian, tantangan serta bakat duniawi dan spiritual, goal/tujuan hidup, tantangan & bakat spiritual, tujuan jiwa beserta potensinya, alternatif karier atau bisnis, analisis kesehatan energi, dan Pesan Semesta untukmu.</p><div class="price">Rp279.000</div><a class="btn" href="https://wa.me/628977937571?text=Halo%20Magna%2C%20aku%20ingin%20Soul%20Map%20Reading." target="_blank" rel="noopener">Pilih sesi ↗</a></article>
 <article class="card"><h3>Past Life Reading — Standard</h3><p>Eksplorasi simbolik tentang siapa dirimu dalam kisah kehidupan masa lalu. Bertujuan untuk mengenali diri mu, pelajaran apa yang kamu bawa & yang harus kamu selesaikan pada kehidupan saat ini. Reading ini mencakup deskripsi diri, cerita hidup yang kamu lalui, trauma yang dialami, pelajaran kehidupan, serta informasi lain yang terbuka untuk dieksplorasi. Hasil dikirim dalam bentuk PDF dengan estimasi pengerjaan 1–2 hari.</p><div class="price">Rp149.000</div><a class="btn" href="https://wa.me/628977937571?text=Halo%20Magna%2C%20aku%20ingin%20Past%20Life%20Reading%20Standard." target="_blank" rel="noopener">Pilih sesi ↗</a></article>
@@ -195,4 +279,17 @@ footer{border-top:1px solid rgba(217,173,97,.25);padding:28px 0;background:rgba(
   <a href="https://wa.me/628977937571" target="_blank" rel="noopener">WhatsApp: 0897-7937-571</a>
 </div>
 </div></footer>
+ <script>
+(function(){
+  var openBtn=document.getElementById('promo27-open'), modal=document.getElementById('promo27-modal');
+  if(!openBtn||!modal) return;
+  document.body.appendChild(modal); /* pindah ke body supaya menutupi seluruh layar */
+  var last;
+  function openIt(){last=document.activeElement;modal.hidden=false;document.documentElement.style.overflow='hidden';modal.querySelector('.promo27-close').focus();}
+  function closeIt(){modal.hidden=true;document.documentElement.style.overflow='';if(last)last.focus();}
+  openBtn.addEventListener('click',openIt);
+  modal.addEventListener('click',function(e){if(e.target===modal||e.target.closest('[data-promo27-close]'))closeIt();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeIt();});
+})();
+</script>   
 </body></html>
