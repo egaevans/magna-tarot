@@ -554,6 +554,34 @@
 .ebook-cover.ebook-cover-img:before{display:none}
 .ebook-cover.ebook-cover-img img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:760px){.ebook-cover.ebook-cover-img{width:min(300px,100%);margin:8px auto 18px}}
+
+/* Tombol Download Aplikasi (Google Play) */
+.play-btn{display:inline-flex;align-items:center;gap:12px;padding:9px 20px 9px 14px;background:#02060d;border:1px solid var(--gold);border-radius:10px;color:#fff;line-height:1.1;transition:.25s ease;box-shadow:0 6px 22px rgba(0,0,0,.35)}
+.play-btn:hover{transform:translateY(-2px);border-color:var(--gold2);box-shadow:0 9px 28px rgba(217,173,97,.25)}
+.play-btn svg{width:26px;height:26px;flex:0 0 auto}
+.play-btn small{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold2);margin-bottom:2px}
+.play-btn strong{display:block;font:600 1.15rem/1.1 var(--sans);color:#fff}
+.hero-app{margin-top:18px}
+.app-strip{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:22px;padding:24px 32px;border:1px solid rgba(217,173,97,.32);border-radius:18px 5px 18px 5px;background:linear-gradient(100deg,rgba(6,15,28,.95),rgba(10,24,40,.88))}
+.app-strip h3{font-size:clamp(1.5rem,2.6vw,2rem);margin:6px 0 4px}
+.app-strip p{margin:0;color:var(--muted);font-size:.86rem}
+@media(max-width:720px){.app-strip{flex-direction:column;align-items:flex-start;padding:22px}.app-strip .play-btn{width:100%;justify-content:center}}
+.hero-app-note{margin:10px 0 0;color:#d5d7de;font-size:.82rem;max-width:440px}
+.hero-app-note b{color:var(--gold2);font-weight:600}
+/* Bagian benefit aplikasi (bawah) */
+.app-section{margin-top:22px;padding:clamp(24px,4vw,42px);border:1px solid rgba(217,173,97,.4);border-radius:30px 6px 30px 6px;background:radial-gradient(ellipse at 100% 0%,rgba(217,173,97,.16),transparent 55%),linear-gradient(135deg,rgba(8,20,36,.95),rgba(3,9,18,.97))}
+.app-head{text-align:center;max-width:680px;margin:0 auto 26px}
+.app-head h3{font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;margin:8px 0 10px}
+.app-head p{color:var(--muted);margin:0}
+.app-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.app-benefit{padding:18px;border:1px solid rgba(217,173,97,.24);border-radius:18px 4px 18px 4px;background:rgba(3,10,20,.6)}
+.app-benefit .ic{color:var(--gold2);font-size:1.2rem}
+.app-benefit h4{font:500 1.3rem/1.1 var(--serif);color:#f1d29a;margin:6px 0 6px}
+.app-benefit p{color:var(--muted);font-size:.82rem;line-height:1.6;margin:0}
+.app-cta{text-align:center}
+.app-cta small{display:block;margin-top:10px;color:var(--muted);font-size:.75rem}
+@media(max-width:860px){.app-benefits{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.app-benefits{grid-template-columns:1fr}.app-cta .play-btn{width:100%;justify-content:center}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Magna Tarot","description":"Tarot reading online offline, Soul Map Reading, Past Life Reading, relationship reading, refleksi diri, dan tarot untuk event.","url":"https://magnatarot.com/","sameAs":["https://instagram.com/magna_tarot_","https://tiktok.com/@magna_tarot","https://youtube.com/@magnatarotindonesia"],"priceRange":"Rp39.000-Rp399.000","areaServed":[
@@ -646,6 +674,14 @@
     Tarot Reading Jakarta — Info Sesi Offline ↗
   </a>
 </p>
+          <!-- TOMBOL DOWNLOAD APLIKASI (ATAS) -->
+          <div class="hero-app">
+            <a class="play-btn" href="https://play.google.com/store/apps/details?id=GANTI_DENGAN_ID_APLIKASI" target="_blank" rel="noopener" aria-label="Download aplikasi Magna Tarot di Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#d9ad61"/></svg>
+              <span><small>Download di</small><strong>Google Play</strong></span>
+            </a>
+            <p class="hero-app-note"><b>Gratis:</b> 1 kartu tarot setiap hari dan energi harian sesuai birth chart-mu, langsung di HP.</p>
+          </div>
         </div>
       </div>
 </section>
@@ -812,7 +848,31 @@
     </section>
 
     <section class="cta-wrap" id="kontak">
-      <div class="wrap"><div class="cta"><div><div class="eyebrow">Your next chapter starts with a question</div><h2>Punya pertanyaan atau siap booking?</h2><p>Ceritakan kebutuhanmu, lalu kita pilih sesi yang paling sesuai.</p></div><a class="btn btn-gold" href="https://wa.me/628977937571?text=Halo%20Magna%20Tarot%2C%20aku%20ingin%20konsultasi%20dan%20booking." target="_blank" rel="noopener">☏ Chat di WhatsApp ↗</a></div></div>
+      <div class="wrap"><div class="cta"><div><div class="eyebrow">Your next chapter starts with a question</div><h2>Punya pertanyaan atau siap booking?</h2><p>Ceritakan kebutuhanmu, lalu kita pilih sesi yang paling sesuai.</p></div><a class="btn btn-gold" href="https://wa.me/628977937571?text=Halo%20Magna%20Tarot%2C%20aku%20ingin%20konsultasi%20dan%20booking." target="_blank" rel="noopener">☏ Chat di WhatsApp ↗</a></div>
+        <!-- TOMBOL DOWNLOAD APLIKASI (BAWAH) -->
+        <div class="app-section">
+          <div class="app-head">
+            <div class="eyebrow">Aplikasi Magna Tarot · Android</div>
+            <h3>Ruang refleksimu, kini setiap hari di genggaman.</h3>
+            <p>Mulai hari dengan pesan kartu yang dipilih sesuai bintangmu. Simpan perjalananmu dan kenali pola dirimu dari hari ke hari.</p>
+          </div>
+          <div class="app-benefits">
+            <div class="app-benefit"><div class="ic">✦</div><h4>Kartu gratis setiap hari</h4><p>Satu kartu tarot untukmu setiap hari, gratis selamanya. Cukup buka aplikasi dan dapatkan pesanmu.</p></div>
+            <div class="app-benefit"><div class="ic">☉</div><h4>Energi harian sesuai birth chart</h4><p>Bacaan harian yang menyesuaikan zodiak, bulan, dan rising sign-mu, bukan ramalan umum untuk semua orang.</p></div>
+            <div class="app-benefit"><div class="ic">❖</div><h4>3 kartu: Fokus, Tantangan, Pesan</h4><p>Bacaan lengkap tiga kartu setiap hari untuk tahu apa yang perlu difokuskan dan diwaspadai. Coba gratis 7 hari.</p></div>
+            <div class="app-benefit"><div class="ic">♡</div><h4>Cek kecocokan pasangan</h4><p>Lihat chemistry dan ikatan emosi kalian berdua, plus kartu hubungan kalian bulan ini.</p></div>
+            <div class="app-benefit"><div class="ic">☾</div><h4>Jurnal tarot pribadi</h4><p>Kartumu tersimpan otomatis setiap hari. Tambahkan catatan dan lihat pola yang berulang dalam hidupmu.</p></div>
+            <div class="app-benefit"><div class="ic">✧</div><h4>Arti lengkap 78 kartu</h4><p>Belajar arti setiap kartu, tegak maupun terbalik. Bagikan kartumu ke Story Instagram, WhatsApp, atau TikTok.</p></div>
+          </div>
+          <div class="app-cta">
+          <a class="play-btn" href="https://play.google.com/store/apps/details?id=GANTI_DENGAN_ID_APLIKASI" target="_blank" rel="noopener" aria-label="Download aplikasi Magna Tarot di Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#d9ad61"/></svg>
+            <span><small>Download di</small><strong>Google Play</strong></span>
+          </a>
+          <small>Gratis download · Tersedia untuk Android</small>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -829,13 +889,14 @@
   <script>
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
-    menuToggle.addEventListener('click', () => {
+    if (menuToggle) menuToggle.addEventListener('click', () => {
       const open = navLinks.classList.toggle('open');
       menuToggle.setAttribute('aria-expanded', String(open));
       menuToggle.textContent = open ? '✕' : '☰';
     });
     navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
       navLinks.classList.remove('open');
+      if (!menuToggle) return;
       menuToggle.setAttribute('aria-expanded', 'false');
       menuToggle.textContent = '☰';
     }));
