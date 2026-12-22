@@ -1,6 +1,6 @@
 # Magna Tarot
 
-> Magna Tarot adalah layanan tarot reading online dan offline (Jakarta) oleh Ega, tarot reader sejak 2019. Topik sesi: percintaan, karier, keuangan, dan refleksi diri. Tarot digunakan sebagai bahan refleksi, bukan penentu nasib secara mutlak.
+> Magna Tarot adalah layanan tarot reading online dan offline (Jakarta) oleh Ega, tarot reader sejak 2019. Ada juga Special Reading: Kehidupanmu di 2027 (PDF 20–25 halaman). Topik sesi: percintaan, karier, keuangan, dan refleksi diri. Tarot digunakan sebagai bahan refleksi, bukan penentu nasib secara mutlak.
 
 - Bahasa: Indonesia
 - Area: online, sesi tatap muka di Jakarta (dengan janji temu), dan event
@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Tarot 2027: Tema Hidupmu Tahun Depan](https://magnatarot.com/tarot-2027.html): cara menghitung kartu tarot tahunan 2027 dari tanggal lahir dan arti tiap kartu
 - [Panduan Tarot](https://magnatarot.com/artikel.html): pengenalan tarot dan kumpulan artikel
 - [Apa Itu Tarot Reading?](https://magnatarot.com/apa-itu-tarot-reading.html): pengertian dan cara kerja tarot reading
 - [Apakah Tarot Bisa Meramal Masa Depan?](https://magnatarot.com/tarot-meramal-masa-depan.html): tarot sebagai pembacaan kemungkinan, bukan kepastian
